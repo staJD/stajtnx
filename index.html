@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta name="description" content="StajTnx is a landscape Android controller for TONEX ONE. Connect over USB to switch presets, edit your rig, and play through songs and setlists.">
+  <title>StajTnx — Android USB Controller for TONEX ONE</title>
+  <link rel="icon" href="./assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="StajTnx home">
+        <span class="brand-staj" aria-hidden="true"></span>
+        <span class="brand-tnx" aria-hidden="true"></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#modes">Modes</a>
+        <a href="#screens">Screens</a>
+        <a class="nav-setup" href="#setup">Setup</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Android · Direct USB</p>
+          <h1 id="hero-title">Your rig.<br><em>In reach.</em></h1>
+          <p class="hero-description">StajTnx gives your TONEX ONE a landscape control surface. Switch presets, shape your sound, and move through a set from your Android screen.</p>
+          <a class="button button-primary" href="#setup">How to connect</a>
+          <a class="text-link" href="#screens">See the screens</a>
+        </div>
+        <figure class="hero-visual">
+          <div class="device-frame">
+            <div class="stage-crop">
+              <img src="./assets/stage.png" alt="StajTnx Stage view with five effect blocks, amp and cabinet, live controls, and four song slots." width="2000" height="1200" fetchpriority="high">
+            </div>
+          </div>
+          <figcaption>Stage view <span aria-hidden="true">/</span> Song mode</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="modes" id="modes" aria-labelledby="modes-title">
+      <div class="container section-block">
+        <div class="section-heading">
+          <h2 id="modes-title">Navigate the way you play.</h2>
+          <p>Four ways to move through the rig, with four slots at your fingertips.</p>
+        </div>
+        <dl class="mode-grid">
+          <div>
+            <dt>Preset</dt>
+            <dd>Step through the 20 presets in the order stored on your pedal.</dd>
+          </div>
+          <div>
+            <dt>Bank</dt>
+            <dd>Jump to the first slot of the next or previous four-preset bank.</dd>
+          </div>
+          <div>
+            <dt>Song</dt>
+            <dd>Give each song up to four named parts, each linked to a pedal preset.</dd>
+          </div>
+          <div>
+            <dt>Setlist</dt>
+            <dd>Arrange saved songs in playing order and move from one song to the next.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="screens" id="screens" aria-labelledby="screens-title">
+      <div class="container section-block">
+        <div class="section-heading">
+          <h2 id="screens-title">A closer look.</h2>
+          <p>Explore the tools behind the performance screen.</p>
+        </div>
+        <div class="gallery" data-gallery>
+          <div class="gallery-tabs" data-tabs aria-label="App screens" hidden>
+            <button id="tab-editor" type="button" data-panel="panel-editor">Tone editor</button>
+            <button id="tab-setlist" type="button" data-panel="panel-setlist">Setlists</button>
+            <button id="tab-tuner" type="button" data-panel="panel-tuner">Tuner</button>
+          </div>
+          <figure id="panel-editor" class="gallery-panel">
+            <div class="gallery-image"><img src="./assets/editor.png" alt="The amp editor with gain, EQ frequency and Q, presence, depth, mix, and model volume controls." width="1408" height="792" loading="lazy"></div>
+            <figcaption><strong>Fine-tune your rig.</strong> Open an amp, cabinet, or effect block to work with its controls. See the signal order and set effect positions where supported.</figcaption>
+          </figure>
+          <figure id="panel-setlist" class="gallery-panel">
+            <div class="gallery-image"><img src="./assets/setlists.png" alt="The Setlist screen with five setlist tabs and named songs in a 15-slot grid." width="704" height="396" loading="lazy"></div>
+            <figcaption><strong>Put the show in order.</strong> Place songs in setlist slots so you can step through a performance in the order you planned.</figcaption>
+          </figure>
+          <figure id="panel-tuner" class="gallery-panel">
+            <div class="gallery-image"><img src="./assets/tuner.png" alt="The tuner showing the note A and a pitch scale around the center reference." width="1408" height="792" loading="lazy"></div>
+            <figcaption><strong>Tune from the Stage view.</strong> The tuner reads the pedal’s USB audio input to show the note and pitch offset.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="setup" id="setup" aria-labelledby="setup-title">
+      <div class="container section-block setup-inner">
+        <div class="setup-copy">
+          <h2 id="setup-title">Plug in and play.</h2>
+          <p>Use an Android device with USB host support and a USB data cable.</p>
+          <ol class="setup-steps">
+            <li><span class="step-number" aria-hidden="true">1</span><strong>Power your TONEX ONE.</strong> Connect the pedal to your Android device over USB.</li>
+            <li><span class="step-number" aria-hidden="true">2</span><strong>Open StajTnx.</strong> Tap the pedal illustration on the connection screen and approve USB access if prompted.</li>
+            <li><span class="step-number" aria-hidden="true">3</span><strong>Let the preset list load.</strong> StajTnx reads the pedal’s 20 preset names and opens the Stage view.</li>
+          </ol>
+        </div>
+        <figure class="setup-visual">
+          <img src="./assets/connect.png" alt="StajTnx connection screen with the pedal illustration, USB detected message, and Demo button." width="2000" height="1200" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="container section-block faq-inner">
+        <h2 id="faq-title">Common questions</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Can I try it without the pedal?</summary>
+            <p>Yes. Tap <strong>Demo</strong> on the StajTnx connection screen to explore the controls with sample data.</p>
+          </details>
+          <details>
+            <summary>Where do the preset names and colors come from?</summary>
+            <p>StajTnx reads preset names and LED colors from your TONEX ONE. Song and setlist organization is saved in StajTnx on your Android device.</p>
+          </details>
+          <details>
+            <summary>What version of Android is required?</summary>
+            <p>The app requires Android 8.0 or later. Direct connection also requires Android USB host support and a cable that carries data.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top" aria-label="StajTnx home">
+        <span class="brand-staj" aria-hidden="true"></span>
+        <span class="brand-tnx" aria-hidden="true"></span>
+      </a>
+      <p>An independent companion app for IK Multimedia TONEX ONE.</p>
+    </div>
+  </footer>
+</body>
+</html>
