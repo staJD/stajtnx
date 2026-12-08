@@ -38,11 +38,11 @@
         </div>
         <figure class="hero-visual">
           <div class="device-frame">
-            <div class="stage-crop">
-              <img src="./assets/stage.png" alt="StajTnx Stage view with five effect blocks, amp and cabinet, live controls, and four song slots." width="2000" height="1200" fetchpriority="high">
+            <div class="stage-screen">
+              <img src="./assets/stage.png" alt="StajTnx Song mode playing Night Drive, with active effects and four parts named Verse, Chorus, Lead, and Outro." width="1280" height="720" fetchpriority="high">
             </div>
           </div>
-          <figcaption>Stage view <span aria-hidden="true">/</span> Song mode</figcaption>
+          <figcaption>Song mode <span aria-hidden="true">/</span> Demo song</figcaption>
         </figure>
       </div>
     </section>
@@ -82,17 +82,37 @@
         </div>
         <div class="gallery" data-gallery>
           <div class="gallery-tabs" data-tabs aria-label="App screens" hidden>
-            <button id="tab-editor" type="button" data-panel="panel-editor">Tone editor</button>
+            <button id="tab-songs" type="button" data-panel="panel-songs">Songs</button>
+            <button id="tab-song-editor" type="button" data-panel="panel-song-editor">Song editor</button>
             <button id="tab-setlist" type="button" data-panel="panel-setlist">Setlists</button>
+            <button id="tab-banks" type="button" data-panel="panel-banks">Preset banks</button>
+            <button id="tab-editor" type="button" data-panel="panel-editor">Tone editor</button>
+            <button id="tab-cabinet" type="button" data-panel="panel-cabinet">Cabinet</button>
             <button id="tab-tuner" type="button" data-panel="panel-tuner">Tuner</button>
           </div>
-          <figure id="panel-editor" class="gallery-panel">
-            <div class="gallery-image"><img src="./assets/editor.png" alt="The amp editor with gain, EQ frequency and Q, presence, depth, mix, and model volume controls." width="1408" height="792" loading="lazy"></div>
-            <figcaption><strong>Fine-tune your rig.</strong> Open an amp, cabinet, or effect block to work with its controls. See the signal order and set effect positions where supported.</figcaption>
+          <figure id="panel-songs" class="gallery-panel">
+            <div class="gallery-image"><img src="./assets/songs.png" alt="The Songs screen with Night Drive, Open Road, After Midnight, City Lights, Paper Skies, and Last Light." width="1280" height="720" loading="lazy"></div>
+            <figcaption><strong>Play by song.</strong> Choose a song to open its first assigned part. Switch between its parts from the Stage view.</figcaption>
+          </figure>
+          <figure id="panel-song-editor" class="gallery-panel">
+            <div class="gallery-image"><img src="./assets/song-editor.png" alt="Night Drive in the song editor with a song tempo and four named parts assigned to presets." width="1280" height="720" loading="lazy"></div>
+            <figcaption><strong>Build the parts of a song.</strong> Name up to four parts, assign a pedal preset to each, and set a song tempo if needed.</figcaption>
           </figure>
           <figure id="panel-setlist" class="gallery-panel">
-            <div class="gallery-image"><img src="./assets/setlists.png" alt="The Setlist screen with five setlist tabs and named songs in a 15-slot grid." width="704" height="396" loading="lazy"></div>
+            <div class="gallery-image"><img src="./assets/setlists.png" alt="The Setlist screen with five setlist tabs and named songs in a 15-slot grid." width="1280" height="720" loading="lazy"></div>
             <figcaption><strong>Put the show in order.</strong> Place songs in setlist slots so you can step through a performance in the order you planned.</figcaption>
+          </figure>
+          <figure id="panel-banks" class="gallery-panel">
+            <div class="gallery-image"><img src="./assets/banks.png" alt="The Banks screen showing the pedal's five banks with four selectable preset slots in each row." width="1280" height="720" loading="lazy"></div>
+            <figcaption><strong>See all five banks.</strong> Tap a slot to load its preset, or tap a bank number to load its first slot.</figcaption>
+          </figure>
+          <figure id="panel-editor" class="gallery-panel">
+            <div class="gallery-image"><img src="./assets/editor.png" alt="The amp editor with gain, EQ frequency and Q, presence, depth, mix, and model volume controls." width="1280" height="720" loading="lazy"></div>
+            <figcaption><strong>Fine-tune your rig.</strong> Open an amp, cabinet, or effect block to work with its controls. See the signal order and set effect positions where supported.</figcaption>
+          </figure>
+          <figure id="panel-cabinet" class="gallery-panel">
+            <div class="gallery-image"><img src="./assets/cabinet.png" alt="The cabinet editor with Tone Model, Custom IR, and VIR options." width="1280" height="720" loading="lazy"></div>
+            <figcaption><strong>Choose the cabinet.</strong> Find Tone Model, Custom IR, and VIR in the cabinet block.</figcaption>
           </figure>
           <figure id="panel-tuner" class="gallery-panel">
             <div class="gallery-image"><img src="./assets/tuner.png" alt="StajTnx’s built-in tuner displaying the note A and a pitch scale." width="1408" height="792" loading="lazy"></div>

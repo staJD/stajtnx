@@ -75,8 +75,8 @@ h2 { font-size: clamp(2.1rem, 4vw, 3.75rem); line-height: 1.04; letter-spacing: 
   background: linear-gradient(155deg, #29252d 0%, #0b0b0d 38%, #100e10 100%);
   box-shadow: 0 1.4rem 3rem #0904069e, 0 0 0 5px #110d129b, 0 0 5rem #9b23262c;
 }
-.stage-crop { aspect-ratio: 2000 / 1080; overflow: hidden; background: black; border-radius: 0.32rem; }
-.stage-crop img { width: 100%; margin-top: -3.3%; }
+.stage-screen { aspect-ratio: 16 / 9; overflow: hidden; background: black; border-radius: 0.32rem; }
+.stage-screen img { width: 100%; }
 .hero-visual figcaption { margin: 1.05rem 0 0; color: #c4b5bd; font-size: 0.875rem; letter-spacing: 0.02em; text-align: center; }
 .hero-visual figcaption span { margin-inline: 0.45rem; color: #f07981; }
 
