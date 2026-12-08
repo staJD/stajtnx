@@ -75,10 +75,20 @@ h2 { font-size: clamp(2.1rem, 4vw, 3.75rem); line-height: 1.04; letter-spacing: 
   background: linear-gradient(155deg, #29252d 0%, #0b0b0d 38%, #100e10 100%);
   box-shadow: 0 1.4rem 3rem #0904069e, 0 0 0 5px #110d129b, 0 0 5rem #9b23262c;
 }
-.stage-screen { aspect-ratio: 16 / 9; overflow: hidden; background: black; border-radius: 0.32rem; }
-.stage-screen img { width: 100%; }
+.stage-screen { aspect-ratio: 2000 / 1080; overflow: hidden; background: black; border-radius: 0.32rem; }
+.stage-screen img { width: 100%; margin-top: -3.3%; }
 .hero-visual figcaption { margin: 1.05rem 0 0; color: #c4b5bd; font-size: 0.875rem; letter-spacing: 0.02em; text-align: center; }
 .hero-visual figcaption span { margin-inline: 0.45rem; color: #f07981; }
+
+.stage-guide { border-bottom: 1px solid var(--border); }
+.stage-guide-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+.stage-guide-grid > div { padding: 1.2rem 1.3rem; background: #121215; border: 1px solid var(--border); border-radius: 0.42rem; }
+.stage-guide-grid dt { font-size: 1.2rem; font-weight: 760; letter-spacing: -0.02em; }
+.stage-guide-grid dd { margin-top: 0.45rem; color: var(--muted); line-height: 1.6; }
+.stage-guide-grid .slot-guide { border-color: #79431f; }
+.stage-guide-grid .slot-example { display: inline-flex; overflow: hidden; margin-top: 0.8rem; color: #151315; background: #faf9f9; border-radius: 0.18rem; font-size: 0.9375rem; }
+.slot-example span { display: grid; place-items: center; min-width: 1.8rem; padding-inline: 0.35rem; color: #150b03; background: #e76b0a; font-weight: 800; }
+.slot-example strong { padding: 0.15rem 1rem 0.15rem 0.6rem; }
 
 .modes { background: var(--panel); border-bottom: 1px solid var(--border); }
 .mode-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid #393941; }
@@ -171,6 +181,7 @@ h2 { font-size: clamp(2.1rem, 4vw, 3.75rem); line-height: 1.04; letter-spacing: 
   .hero h1 { font-size: clamp(3.65rem, 15.6vw, 5.3rem); }
   .hero-description { margin: 1.2rem 0 1.15rem; }
   .hero-visual figcaption { margin-top: 0.83rem; }
+  .stage-guide-grid { grid-template-columns: minmax(0, 1fr); }
   .mode-grid > div { padding: 0.95rem 0.8rem 1.15rem; }
   .mode-grid dt { font-size: 1.2rem; }
   .gallery-tabs button { padding-inline: 0.65rem; }
